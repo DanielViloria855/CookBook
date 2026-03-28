@@ -1,0 +1,162 @@
+import { StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#FFF8F0',
+  },
+  scrollContent: {
+    padding: 16,
+    paddingBottom: 40,
+  },
+  header: {
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 24,
+    marginBottom: 16,
+    elevation: 3,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+  },
+  emoji: {
+    fontSize: 60,
+    marginBottom: 10,
+  },
+  recipeName: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#2D2D2D',
+    textAlign: 'center',
+  },
+  category: {
+    fontSize: 14,
+    color: '#E85D04',
+    marginTop: 6,
+    fontWeight: '500',
+  },
+  quickInfoRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: 16,
+    gap: 8,
+  },
+  infoBadge: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    padding: 12,
+    alignItems: 'center',
+    elevation: 2,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.08,
+    shadowRadius: 3,
+  },
+  infoBadgeLabel: {
+    fontSize: 11,
+    color: '#999999',
+    marginBottom: 4,
+  },
+  infoBadgeValue: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#2D2D2D',
+  },
+  favButton: {
+    flex: 1,
+    backgroundColor: '#FFF0E6',
+    borderRadius: 12,
+    padding: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1.5,
+    borderColor: '#E85D04',
+  },
+  favButtonActive: {
+    backgroundColor: '#E85D04',
+  },
+  favButtonText: {
+    fontSize: 12,
+    fontWeight: '600',
+    color: '#E85D04',
+  },
+  favButtonTextActive: {
+    color: '#FFFFFF',
+  },
+  section: {
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    padding: 20,
+    marginBottom: 16,
+    elevation: 3,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+  },
+  sectionTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#2D2D2D',
+    marginBottom: 14,
+  },
+  ingredientRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 8,
+  },
+  bullet: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#E85D04',
+    marginRight: 12,
+  },
+  ingredientText: {
+    fontSize: 15,
+    color: '#444444',
+  },
+  stepRow: {
+    flexDirection: 'row',
+    marginBottom: 14,
+    alignItems: 'flex-start',
+  },
+  stepNumber: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    backgroundColor: '#E85D04',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 12,
+    marginTop: 2,
+  },
+  stepNumberText: {
+    color: '#FFFFFF',
+    fontWeight: 'bold',
+    fontSize: 13,
+  },
+  stepText: {
+    flex: 1,
+    fontSize: 15,
+    color: '#444444',
+    lineHeight: 22,
+  },
+  backButton: {
+    backgroundColor: '#E85D04',
+    borderRadius: 12,
+    padding: 16,
+    alignItems: 'center',
+    marginTop: 8,
+  },
+  backButtonText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+});
+
+export default styles;
